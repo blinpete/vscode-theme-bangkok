@@ -2,7 +2,7 @@
   "publisher": "blinpete",
   "name": "theme-bangkok",
   "displayName": "Bangkok Theme",
-  "version": "0.1.6",
+  "version": "0.2.2",
   "packageManager": "pnpm@10.15.0",
   "description": "Bangkok theme for VS Code",
   "license": "MIT",
@@ -35,7 +35,8 @@
     "themes/*"
   ],
   "engines": {
-    "vscode": "^1.43.0"
+    "vscode": "^1.43.0",
+    "node": "^24"
   },
   "contributes": {
     "themes": [
@@ -73,7 +74,9 @@
     "lint": "eslint .",
     "prepublishOnly": "npm run build",
     "release": "bumpp --all",
-    "package": "vsce package --no-dependencies"
+    "package": "vsce package --no-dependencies",
+    "ci:publish-vsce": "vsce publish --oidc --no-dependencies --packagePath ./*.vsix",
+    "ci:publish-ovsx": "ovsx publish --trusted-publishing --no-dependencies --packagePath ./*.vsix"
   },
   "devDependencies": {
     "@antfu/eslint-config": "^5.2.1",
@@ -81,13 +84,13 @@
     "@types/color": "^4.2.0",
     "@types/fs-extra": "^11.0.4",
     "@types/node": "^24.3.0",
-    "@vscode/vsce": "^3.6.0",
+    "@vscode/vsce": "^4.1.0",
     "@xterm/xterm": "^5.5.0",
     "bumpp": "^10.2.3",
     "color": "^5.0.0",
     "eslint": "^9.33.0",
     "fs-extra": "^11.3.1",
-    "ovsx": "^0.10.5",
+    "ovsx": "^1.3.0",
     "tsup": "^8.5.0",
     "tsx": "^4.20.4",
     "typescript": "^5.9.2",
