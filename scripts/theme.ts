@@ -168,14 +168,38 @@ export default function getTheme(options: ThemeDefinition) {
       'editor.wordHighlightStrongBackground': pick({ light: '#1c6b4810', dark: '#1c6b4810' }),
       'editorBracketMatch.background': pick({ light: '#1c6b4820', dark: '#4d937520' }),
 
+      // --------------------------------------------------------------------------
+      //                                diffEditor
+      // --------------------------------------------------------------------------
       // 'diffEditor.insertedTextBackground': pick({ light: '#1c6b4830', dark: '#4d937550' }),
       // 'diffEditor.removedTextBackground': pick({ light: '#ab595940', dark: '#ab595950' }),
 
-      'diffEditor.insertedTextBackground': pick({ light: '#1c6b4830', dark: '#4603' }),
-      'diffEditor.removedTextBackground': pick({ light: '#ab595940', dark: '#6304' }),
+      // 'diffEditor.insertedTextBackground': pick({ light: '#1c6b4830', dark: '#4603' }),
+      // 'diffEditor.removedTextBackground': pick({ light: '#ab595940', dark: '#6304' }),
+      // 'diffEditor.insertedLineBackground': pick({ light: '#118888', dark: '#11550030' }),
+      // 'diffEditor.removedLineBackground': pick({ light: '#188', dark: '#37200070' }),
 
-      'diffEditor.insertedLineBackground': pick({ light: '#118888', dark: '#11550030' }),
-      'diffEditor.removedLineBackground': pick({ light: '#188', dark: '#37200070' }),
+      // semantic tokens
+      'diffEditor.move.border': v('border'),
+      'diffEditor.moveActive.border': v('secondaryForeground'),
+      'diffEditor.diagonalFill': v('activeBackground'),
+
+      // custom tokens
+      'diffEditor.insertedLineBackground': v('insertedLineBackground'),
+      'diffEditorGutter.insertedLineBackground': v('insertedLineBackground'),
+      'diffEditor.removedLineBackground': v('removedLineBackground'),
+      'diffEditorGutter.removedLineBackground': v('removedLineBackground'),
+      'diffEditor.insertedTextBackground': v('insertedTextBackground'),
+      'diffEditor.removedTextBackground': v('removedTextBackground'),
+
+      // Experimental grayscale
+      // 'diffEditor.insertedLineBackground': '#1c1c1c',
+      // 'diffEditor.removedLineBackground': '#0b0b0b',
+      // 'diffEditor.insertedTextBackground': '#2d2d2d',
+      // 'diffEditor.removedTextBackground': '#050505',
+      // 'diffEditorGutter.insertedLineBackground': '#3f3f3f',
+      // 'diffEditorGutter.removedLineBackground': '#1e1e1e',
+      // --------------------------------------------------------------------------
 
       'scrollbar.shadow': pick({ light: '#6a737d33', dark: '#0000' }),
       'scrollbarSlider.background': v('faded'),

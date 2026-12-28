@@ -94,6 +94,8 @@ function defineTheme(config: ThemeConfig): ThemeDefinition {
     _accent_1_alt:     [luminosity + 30 * coef, 40, 35],
     _accent_1_alt_alt: [luminosity + 30 * coef, 5, 205],
     _accent_2:         [luminosity + 42 * coef, 10, 205],
+    _diff_inserted:    [luminosity_bg + 15 * coef, 20, 150],
+    _diff_removed:     [luminosity_bg + 20 * coef, 25, 30],
   }
 
   // warm 3 (LCH)
@@ -164,6 +166,12 @@ function defineTheme(config: ThemeConfig): ThemeDefinition {
       constant: vars._accent_1_alt_alt, // [luminosity_light - 55, 30+20, 50+10]],
       namespace: [luminosity + 35 * coef, 35, 5], // [luminosity_light - 55, 35+5, 5]],
       decorator: vars._accent_1_alt,
+
+      // diffEditor
+      insertedTextBackground: vars._diff_inserted,
+      removedTextBackground: vars._diff_removed,
+      insertedLineBackground: alpha(vars._diff_inserted, 0.50),
+      removedLineBackground: alpha(vars._diff_removed, 0.50),
 
       // colors
       green:   [55, 30, 160],
