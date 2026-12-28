@@ -35,7 +35,8 @@
     "themes/*"
   ],
   "engines": {
-    "vscode": "^1.43.0"
+    "vscode": "^1.43.0",
+    "node": "^24"
   },
   "contributes": {
     "themes": [
